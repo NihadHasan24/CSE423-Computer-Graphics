@@ -1,0 +1,1779 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R 11 0 R 13 0 R 15 0 R 17 0 R] /Count 7 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 2150 >>
+stream
+0.055 0.125 0.180 rg
+0.00 0.00 595.00 842.00 re f
+0.000 0.560 0.520 rg
+0.00 618.00 14.00 154.00 re f
+BT
+/F2 10.00 Tf
+0.090 0.680 0.440 rg
+1 0 0 1 54.00 748.00 Tm
+(PROJECT CONCEPT AND FEATURE DOCUMENT) Tj
+ET
+BT
+/F2 30.00 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 54.00 688.00 Tm
+(AI Smart Traffic) Tj
+ET
+BT
+/F2 30.00 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 54.00 648.00 Tm
+(Control System) Tj
+ET
+BT
+/F1 18.00 Tf
+0.720 0.840 0.870 rg
+1 0 0 1 54.00 610.00 Tm
+(3D Adaptive City Simulation) Tj
+ET
+0.075 0.165 0.220 rg
+54.00 405.00 487.00 142.00 re f
+BT
+/F2 10.00 Tf
+0.960 0.650 0.160 rg
+1 0 0 1 75.00 516.00 Tm
+(THE PROJECT IDEA) Tj
+ET
+BT
+/F1 11.50 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 75.00 486.00 Tm
+(An interactive smart-city simulation that observes traffic demand in) Tj
+ET
+BT
+/F1 11.50 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 75.00 469.00 Tm
+(real time, adapts signal timing, prioritizes ambulances, predicts) Tj
+ET
+BT
+/F1 11.50 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 75.00 452.00 Tm
+(congestion, and demonstrates how weather and driver behavior affect an) Tj
+ET
+BT
+/F1 11.50 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 75.00 435.00 Tm
+(urban intersection.) Tj
+ET
+BT
+/F2 25.00 Tf
+0.090 0.680 0.440 rg
+1 0 0 1 54.00 318.00 Tm
+(4) Tj
+ET
+BT
+/F1 8.80 Tf
+0.720 0.840 0.870 rg
+1 0 0 1 54.00 296.00 Tm
+(traffic directions) Tj
+ET
+BT
+/F2 25.00 Tf
+0.090 0.680 0.440 rg
+1 0 0 1 179.00 318.00 Tm
+(3) Tj
+ET
+BT
+/F1 8.80 Tf
+0.720 0.840 0.870 rg
+1 0 0 1 179.00 296.00 Tm
+(weather modes) Tj
+ET
+BT
+/F2 25.00 Tf
+0.090 0.680 0.440 rg
+1 0 0 1 304.00 318.00 Tm
+(3) Tj
+ET
+BT
+/F1 8.80 Tf
+0.720 0.840 0.870 rg
+1 0 0 1 304.00 296.00 Tm
+(camera views) Tj
+ET
+BT
+/F2 25.00 Tf
+0.090 0.680 0.440 rg
+1 0 0 1 429.00 318.00 Tm
+(2) Tj
+ET
+BT
+/F1 8.80 Tf
+0.720 0.840 0.870 rg
+1 0 0 1 429.00 296.00 Tm
+(control modes) Tj
+ET
+0.220 0.340 0.390 RG
+1.00 w
+54.00 260.00 m 541.00 260.00 l S
+BT
+/F1 11.00 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 54.00 227.00 Tm
+(Built with Python, PyOpenGL, GLUT, and GLU) Tj
+ET
+BT
+/F1 9.50 Tf
+0.720 0.840 0.870 rg
+1 0 0 1 54.00 204.00 Tm
+(Designed for education, demonstration, and smart-city research prototypes) Tj
+ET
+BT
+/F2 8.50 Tf
+0.090 0.680 0.440 rg
+1 0 0 1 54.00 62.00 Tm
+(AI SMART TRAFFIC CONTROL SYSTEM) Tj
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 4336 >>
+stream
+0.055 0.125 0.180 rg
+0.00 730.00 595.00 112.00 re f
+0.000 0.560 0.520 rg
+0.00 730.00 12.00 112.00 re f
+BT
+/F2 20.00 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 54.00 788.00 Tm
+(1. Project Idea and Purpose) Tj
+ET
+BT
+/F1 9.50 Tf
+0.720 0.840 0.870 rg
+1 0 0 1 54.00 764.00 Tm
+(A responsive digital intersection for testing smarter traffic decisions) Tj
+ET
+BT
+/F2 13.50 Tf
+0.000 0.560 0.520 rg
+1 0 0 1 54.00 697.00 Tm
+(Problem Statement) Tj
+ET
+BT
+/F1 10.20 Tf
+0.105 0.145 0.175 rg
+1 0 0 1 54.00 673.00 Tm
+(Traditional fixed-time traffic lights cannot react to uneven traffic, long queues, emergency) Tj
+ET
+BT
+/F1 10.20 Tf
+0.105 0.145 0.175 rg
+1 0 0 1 54.00 658.50 Tm
+(vehicles, bad weather, or sudden congestion. This creates unnecessary delay, fuel use, driver) Tj
+ET
+BT
+/F1 10.20 Tf
+0.105 0.145 0.175 rg
+1 0 0 1 54.00 644.00 Tm
+(frustration, and slower emergency response.) Tj
+ET
+BT
+/F2 13.50 Tf
+0.000 0.560 0.520 rg
+1 0 0 1 54.00 621.50 Tm
+(Proposed Solution) Tj
+ET
+BT
+/F1 10.20 Tf
+0.105 0.145 0.175 rg
+1 0 0 1 54.00 597.50 Tm
+(The project models a four-way city intersection in 3D and continuously measures the approaching) Tj
+ET
+BT
+/F1 10.20 Tf
+0.105 0.145 0.175 rg
+1 0 0 1 54.00 583.00 Tm
+(traffic. Its adaptive controller selects the most urgent direction and sets a suitable green) Tj
+ET
+BT
+/F1 10.20 Tf
+0.105 0.145 0.175 rg
+1 0 0 1 54.00 568.50 Tm
+(duration using vehicle density, accumulated waiting time, fairness, weather, and ambulance) Tj
+ET
+BT
+/F1 10.20 Tf
+0.105 0.145 0.175 rg
+1 0 0 1 54.00 554.00 Tm
+(priority.) Tj
+ET
+BT
+/F2 13.50 Tf
+0.000 0.560 0.520 rg
+1 0 0 1 54.00 531.50 Tm
+(Primary Objectives) Tj
+ET
+0.090 0.680 0.440 rg
+54.00 503.50 7.00 7.00 re f
+BT
+/F2 10.50 Tf
+0.105 0.145 0.175 rg
+1 0 0 1 71.00 507.50 Tm
+(Reduce waiting time) Tj
+ET
+BT
+/F1 9.60 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 71.00 490.50 Tm
+(Give more useful green time to roads with higher demand instead of relying on a) Tj
+ET
+BT
+/F1 9.60 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 71.00 477.00 Tm
+(fixed cycle.) Tj
+ET
+0.090 0.680 0.440 rg
+54.00 451.50 7.00 7.00 re f
+BT
+/F2 10.50 Tf
+0.105 0.145 0.175 rg
+1 0 0 1 71.00 455.50 Tm
+(Improve emergency response) Tj
+ET
+BT
+/F1 9.60 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 71.00 438.50 Tm
+(Detect an approaching ambulance and immediately create a priority green route.) Tj
+ET
+0.090 0.680 0.440 rg
+54.00 413.00 7.00 7.00 re f
+BT
+/F2 10.50 Tf
+0.105 0.145 0.175 rg
+1 0 0 1 71.00 417.00 Tm
+(Demonstrate safe traffic behavior) Tj
+ET
+BT
+/F1 9.60 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 71.00 400.00 Tm
+(Maintain lane spacing, build realistic queues, support turning, and detect red-) Tj
+ET
+BT
+/F1 9.60 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 71.00 386.50 Tm
+(light violations.) Tj
+ET
+0.090 0.680 0.440 rg
+54.00 361.00 7.00 7.00 re f
+BT
+/F2 10.50 Tf
+0.105 0.145 0.175 rg
+1 0 0 1 71.00 365.00 Tm
+(Visualize environmental effects) Tj
+ET
+BT
+/F1 9.60 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 71.00 348.00 Tm
+(Show clear, rain, and distance-based fog conditions that also influence vehicle) Tj
+ET
+BT
+/F1 9.60 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 71.00 334.50 Tm
+(speed and signal duration.) Tj
+ET
+0.090 0.680 0.440 rg
+54.00 309.00 7.00 7.00 re f
+BT
+/F2 10.50 Tf
+0.105 0.145 0.175 rg
+1 0 0 1 71.00 313.00 Tm
+(Support experimentation) Tj
+ET
+BT
+/F1 9.60 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 71.00 296.00 Tm
+(Allow users to compare automatic and manual control while monitoring traffic) Tj
+ET
+BT
+/F1 9.60 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 71.00 282.50 Tm
+(statistics and score.) Tj
+ET
+0.930 0.955 0.975 rg
+54.00 172.00 487.00 99.00 re f
+BT
+/F2 10.50 Tf
+0.055 0.125 0.180 rg
+1 0 0 1 72.00 251.00 Tm
+(Important technical description) Tj
+ET
+BT
+/F1 9.60 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 72.00 230.00 Tm
+(The current 'AI' is an explainable real-time heuristic controller. It makes) Tj
+ET
+BT
+/F1 9.60 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 72.00 216.00 Tm
+(adaptive decisions from live simulation data without requiring a trained machine-) Tj
+ET
+BT
+/F1 9.60 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 72.00 202.00 Tm
+(learning model. This makes the behavior transparent and suitable for an academic) Tj
+ET
+BT
+/F1 9.60 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 72.00 188.00 Tm
+(demonstration.) Tj
+ET
+0.820 0.860 0.870 RG
+0.70 w
+54.00 43.00 m 541.00 43.00 l S
+BT
+/F1 8.00 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 54.00 25.00 Tm
+(AI Smart Traffic Control System) Tj
+ET
+BT
+/F1 8.00 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 496.00 25.00 Tm
+(Page 2 / 7) Tj
+ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 5104 >>
+stream
+0.055 0.125 0.180 rg
+0.00 730.00 595.00 112.00 re f
+0.000 0.560 0.520 rg
+0.00 730.00 12.00 112.00 re f
+BT
+/F2 20.00 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 54.00 788.00 Tm
+(2. Implemented Features - Intelligent Traffic) Tj
+ET
+BT
+/F1 9.50 Tf
+0.720 0.840 0.870 rg
+1 0 0 1 54.00 764.00 Tm
+(Capabilities already present in the Python simulation) Tj
+ET
+0.940 0.970 0.968 rg
+54.00 635.50 487.00 73.50 re f
+0.000 0.560 0.520 rg
+54.00 635.50 4.00 73.50 re f
+BT
+/F2 10.00 Tf
+0.090 0.680 0.440 rg
+1 0 0 1 70.00 688.00 Tm
+(01) Tj
+ET
+BT
+/F2 11.00 Tf
+0.105 0.145 0.175 rg
+1 0 0 1 106.00 688.00 Tm
+(Adaptive signal selection) Tj
+ET
+BT
+/F1 9.40 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 106.00 669.00 Tm
+(Scores each direction using vehicle count, total waiting time, the number of) Tj
+ET
+BT
+/F1 9.40 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 106.00 655.50 Tm
+(long-waiting vehicles, and a fairness bonus before selecting the next green) Tj
+ET
+BT
+/F1 9.40 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 106.00 642.00 Tm
+(signal.) Tj
+ET
+0.940 0.970 0.968 rg
+54.00 577.50 487.00 60.00 re f
+0.000 0.560 0.520 rg
+54.00 577.50 4.00 60.00 re f
+BT
+/F2 10.00 Tf
+0.090 0.680 0.440 rg
+1 0 0 1 70.00 616.50 Tm
+(02) Tj
+ET
+BT
+/F2 11.00 Tf
+0.105 0.145 0.175 rg
+1 0 0 1 106.00 616.50 Tm
+(Dynamic green duration) Tj
+ET
+BT
+/F1 9.40 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 106.00 597.50 Tm
+(Calculates green time from the chosen road's density and the active weather) Tj
+ET
+BT
+/F1 9.40 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 106.00 584.00 Tm
+(bonus, then keeps the result within a safe 4-to-13-second range.) Tj
+ET
+0.940 0.970 0.968 rg
+54.00 506.00 487.00 73.50 re f
+0.000 0.560 0.520 rg
+54.00 506.00 4.00 73.50 re f
+BT
+/F2 10.00 Tf
+0.090 0.680 0.440 rg
+1 0 0 1 70.00 558.50 Tm
+(03) Tj
+ET
+BT
+/F2 11.00 Tf
+0.105 0.145 0.175 rg
+1 0 0 1 106.00 558.50 Tm
+(Ambulance priority) Tj
+ET
+BT
+/F1 9.40 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 106.00 539.50 Tm
+(Places ambulances in a dedicated lane, detects their approach, immediately) Tj
+ET
+BT
+/F1 9.40 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 106.00 526.00 Tm
+(switches the relevant direction to green, and grants an extended priority) Tj
+ET
+BT
+/F1 9.40 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 106.00 512.50 Tm
+(interval.) Tj
+ET
+0.940 0.970 0.968 rg
+54.00 448.00 487.00 60.00 re f
+0.000 0.560 0.520 rg
+54.00 448.00 4.00 60.00 re f
+BT
+/F2 10.00 Tf
+0.090 0.680 0.440 rg
+1 0 0 1 70.00 487.00 Tm
+(04) Tj
+ET
+BT
+/F2 11.00 Tf
+0.105 0.145 0.175 rg
+1 0 0 1 106.00 487.00 Tm
+(Traffic-density monitoring) Tj
+ET
+BT
+/F1 9.40 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 106.00 468.00 Tm
+(Counts vehicles approaching from east, west, north, and south and displays) Tj
+ET
+BT
+/F1 9.40 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 106.00 454.50 Tm
+(those values continuously in the HUD.) Tj
+ET
+0.940 0.970 0.968 rg
+54.00 390.00 487.00 60.00 re f
+0.000 0.560 0.520 rg
+54.00 390.00 4.00 60.00 re f
+BT
+/F2 10.00 Tf
+0.090 0.680 0.440 rg
+1 0 0 1 70.00 429.00 Tm
+(05) Tj
+ET
+BT
+/F2 11.00 Tf
+0.105 0.145 0.175 rg
+1 0 0 1 106.00 429.00 Tm
+(Congestion warning and prediction) Tj
+ET
+BT
+/F1 9.40 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 106.00 410.00 Tm
+(Stores recent density history, identifies jam conditions, and compares) Tj
+ET
+BT
+/F1 9.40 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 106.00 396.50 Tm
+(recent samples to estimate which direction may become congested next.) Tj
+ET
+0.940 0.970 0.968 rg
+54.00 332.00 487.00 60.00 re f
+0.000 0.560 0.520 rg
+54.00 332.00 4.00 60.00 re f
+BT
+/F2 10.00 Tf
+0.090 0.680 0.440 rg
+1 0 0 1 70.00 371.00 Tm
+(06) Tj
+ET
+BT
+/F2 11.00 Tf
+0.105 0.145 0.175 rg
+1 0 0 1 106.00 371.00 Tm
+(Queue and following behavior) Tj
+ET
+BT
+/F1 9.40 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 106.00 352.00 Tm
+(Vehicles stop at calculated queue positions, preserve a minimum following) Tj
+ET
+BT
+/F1 9.40 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 106.00 338.50 Tm
+(gap, and resume movement when traffic conditions allow.) Tj
+ET
+0.940 0.970 0.968 rg
+54.00 274.00 487.00 60.00 re f
+0.000 0.560 0.520 rg
+54.00 274.00 4.00 60.00 re f
+BT
+/F2 10.00 Tf
+0.090 0.680 0.440 rg
+1 0 0 1 70.00 313.00 Tm
+(07) Tj
+ET
+BT
+/F2 11.00 Tf
+0.105 0.145 0.175 rg
+1 0 0 1 106.00 313.00 Tm
+(Rule-violation simulation) Tj
+ET
+BT
+/F1 9.40 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 106.00 294.00 Tm
+(Introduces controlled red-light violators as difficulty rises, detects stop-) Tj
+ET
+BT
+/F1 9.40 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 106.00 280.50 Tm
+(line crossings, records violations, and applies score penalties.) Tj
+ET
+0.940 0.970 0.968 rg
+54.00 216.00 487.00 60.00 re f
+0.000 0.560 0.520 rg
+54.00 216.00 4.00 60.00 re f
+BT
+/F2 10.00 Tf
+0.090 0.680 0.440 rg
+1 0 0 1 70.00 255.00 Tm
+(08) Tj
+ET
+BT
+/F2 11.00 Tf
+0.105 0.145 0.175 rg
+1 0 0 1 106.00 255.00 Tm
+(Progressive difficulty) Tj
+ET
+BT
+/F1 9.40 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 106.00 236.00 Tm
+(Raises traffic frequency and the number of possible violators over time) Tj
+ET
+BT
+/F1 9.40 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 106.00 222.50 Tm
+(while limiting the total vehicle population for stable performance.) Tj
+ET
+0.820 0.860 0.870 RG
+0.70 w
+54.00 43.00 m 541.00 43.00 l S
+BT
+/F1 8.00 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 54.00 25.00 Tm
+(AI Smart Traffic Control System) Tj
+ET
+BT
+/F1 8.00 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 496.00 25.00 Tm
+(Page 3 / 7) Tj
+ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 12 0 R >>
+endobj
+12 0 obj
+<< /Length 5166 >>
+stream
+0.055 0.125 0.180 rg
+0.00 730.00 595.00 112.00 re f
+0.000 0.560 0.520 rg
+0.00 730.00 12.00 112.00 re f
+BT
+/F2 20.00 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 54.00 788.00 Tm
+(3. Implemented Features - Simulation and Interface) Tj
+ET
+BT
+/F1 9.50 Tf
+0.720 0.840 0.870 rg
+1 0 0 1 54.00 764.00 Tm
+(Visual, environmental, vehicle, and user-control capabilities) Tj
+ET
+0.940 0.970 0.968 rg
+54.00 635.50 487.00 73.50 re f
+0.000 0.560 0.520 rg
+54.00 635.50 4.00 73.50 re f
+BT
+/F2 10.00 Tf
+0.090 0.680 0.440 rg
+1 0 0 1 70.00 688.00 Tm
+(01) Tj
+ET
+BT
+/F2 11.00 Tf
+0.105 0.145 0.175 rg
+1 0 0 1 106.00 688.00 Tm
+(3D adaptive city scene) Tj
+ET
+BT
+/F1 9.40 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 106.00 669.00 Tm
+(Renders roads, intersection markings, buildings, windows, trees, street) Tj
+ET
+BT
+/F1 9.40 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 106.00 655.50 Tm
+(lamps, ground surfaces, and multiple traffic-signal structures using OpenGL) Tj
+ET
+BT
+/F1 9.40 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 106.00 642.00 Tm
+(primitives.) Tj
+ET
+0.940 0.970 0.968 rg
+54.00 577.50 487.00 60.00 re f
+0.000 0.560 0.520 rg
+54.00 577.50 4.00 60.00 re f
+BT
+/F2 10.00 Tf
+0.090 0.680 0.440 rg
+1 0 0 1 70.00 616.50 Tm
+(02) Tj
+ET
+BT
+/F2 11.00 Tf
+0.105 0.145 0.175 rg
+1 0 0 1 106.00 616.50 Tm
+(Multi-lane vehicle movement) Tj
+ET
+BT
+/F1 9.40 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 106.00 597.50 Tm
+(Supports eastbound, westbound, northbound, and southbound traffic across) Tj
+ET
+BT
+/F1 9.40 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 106.00 584.00 Tm
+(three lanes, including a designated ambulance lane.) Tj
+ET
+0.940 0.970 0.968 rg
+54.00 519.50 487.00 60.00 re f
+0.000 0.560 0.520 rg
+54.00 519.50 4.00 60.00 re f
+BT
+/F2 10.00 Tf
+0.090 0.680 0.440 rg
+1 0 0 1 70.00 558.50 Tm
+(03) Tj
+ET
+BT
+/F2 11.00 Tf
+0.105 0.145 0.175 rg
+1 0 0 1 106.00 558.50 Tm
+(Turning vehicles) Tj
+ET
+BT
+/F1 9.40 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 106.00 539.50 Tm
+(Randomly assigns straight, left, or right movement and updates direction,) Tj
+ET
+BT
+/F1 9.40 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 106.00 526.00 Tm
+(rotation, and lane position while a vehicle clears the intersection.) Tj
+ET
+0.940 0.970 0.968 rg
+54.00 461.50 487.00 60.00 re f
+0.000 0.560 0.520 rg
+54.00 461.50 4.00 60.00 re f
+BT
+/F2 10.00 Tf
+0.090 0.680 0.440 rg
+1 0 0 1 70.00 500.50 Tm
+(04) Tj
+ET
+BT
+/F2 11.00 Tf
+0.105 0.145 0.175 rg
+1 0 0 1 106.00 500.50 Tm
+(Weather system) Tj
+ET
+BT
+/F1 9.40 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 106.00 481.50 Tm
+(Provides clear, rain, and fog modes. Rain draws animated drops and slows) Tj
+ET
+BT
+/F1 9.40 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 106.00 468.00 Tm
+(traffic; fog uses smooth OpenGL distance fog; both add green-time bonuses.) Tj
+ET
+0.940 0.970 0.968 rg
+54.00 403.50 487.00 60.00 re f
+0.000 0.560 0.520 rg
+54.00 403.50 4.00 60.00 re f
+BT
+/F2 10.00 Tf
+0.090 0.680 0.440 rg
+1 0 0 1 70.00 442.50 Tm
+(05) Tj
+ET
+BT
+/F2 11.00 Tf
+0.105 0.145 0.175 rg
+1 0 0 1 106.00 442.50 Tm
+(Three camera views) Tj
+ET
+BT
+/F1 9.40 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 106.00 423.50 Tm
+(Lets the viewer cycle among aerial and street-level perspectives to inspect) Tj
+ET
+BT
+/F1 9.40 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 106.00 410.00 Tm
+(traffic flow and signal behavior from different angles.) Tj
+ET
+0.940 0.970 0.968 rg
+54.00 332.00 487.00 73.50 re f
+0.000 0.560 0.520 rg
+54.00 332.00 4.00 73.50 re f
+BT
+/F2 10.00 Tf
+0.090 0.680 0.440 rg
+1 0 0 1 70.00 384.50 Tm
+(06) Tj
+ET
+BT
+/F2 11.00 Tf
+0.105 0.145 0.175 rg
+1 0 0 1 106.00 384.50 Tm
+(Live information HUD) Tj
+ET
+BT
+/F1 9.40 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 106.00 365.50 Tm
+(Displays mode, active green direction, timer, weather, camera, density,) Tj
+ET
+BT
+/F1 9.40 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 106.00 352.00 Tm
+(difficulty, score, violations, ambulance status, jam warnings, and) Tj
+ET
+BT
+/F1 9.40 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 106.00 338.50 Tm
+(prediction text.) Tj
+ET
+0.940 0.970 0.968 rg
+54.00 274.00 487.00 60.00 re f
+0.000 0.560 0.520 rg
+54.00 274.00 4.00 60.00 re f
+BT
+/F2 10.00 Tf
+0.090 0.680 0.440 rg
+1 0 0 1 70.00 313.00 Tm
+(07) Tj
+ET
+BT
+/F2 11.00 Tf
+0.105 0.145 0.175 rg
+1 0 0 1 106.00 313.00 Tm
+(Automatic and manual modes) Tj
+ET
+BT
+/F1 9.40 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 106.00 294.00 Tm
+(Runs adaptive decisions automatically or gives the operator direct control) Tj
+ET
+BT
+/F1 9.40 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 106.00 280.50 Tm
+(over the green direction for comparison and demonstrations.) Tj
+ET
+0.940 0.970 0.968 rg
+54.00 202.50 487.00 73.50 re f
+0.000 0.560 0.520 rg
+54.00 202.50 4.00 73.50 re f
+BT
+/F2 10.00 Tf
+0.090 0.680 0.440 rg
+1 0 0 1 70.00 255.00 Tm
+(08) Tj
+ET
+BT
+/F2 11.00 Tf
+0.105 0.145 0.175 rg
+1 0 0 1 106.00 255.00 Tm
+(Performance scoring) Tj
+ET
+BT
+/F1 9.40 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 106.00 236.00 Tm
+(Rewards completed trips, moving traffic, and ambulances; penalizes) Tj
+ET
+BT
+/F1 9.40 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 106.00 222.50 Tm
+(violations and severe congestion; and keeps the score within a defined) Tj
+ET
+BT
+/F1 9.40 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 106.00 209.00 Tm
+(range.) Tj
+ET
+0.820 0.860 0.870 RG
+0.70 w
+54.00 43.00 m 541.00 43.00 l S
+BT
+/F1 8.00 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 54.00 25.00 Tm
+(AI Smart Traffic Control System) Tj
+ET
+BT
+/F1 8.00 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 496.00 25.00 Tm
+(Page 4 / 7) Tj
+ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 14 0 R >>
+endobj
+14 0 obj
+<< /Length 4415 >>
+stream
+0.055 0.125 0.180 rg
+0.00 730.00 595.00 112.00 re f
+0.000 0.560 0.520 rg
+0.00 730.00 12.00 112.00 re f
+BT
+/F2 20.00 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 54.00 788.00 Tm
+(4. User Controls and Adaptive Workflow) Tj
+ET
+BT
+/F1 9.50 Tf
+0.720 0.840 0.870 rg
+1 0 0 1 54.00 764.00 Tm
+(How to operate the simulation and how each automatic decision is made) Tj
+ET
+BT
+/F2 13.50 Tf
+0.000 0.560 0.520 rg
+1 0 0 1 54.00 697.00 Tm
+(Keyboard Controls) Tj
+ET
+0.055 0.125 0.180 rg
+54.00 644.00 487.00 29.00 re f
+BT
+/F2 9.50 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 66.00 654.00 Tm
+(KEY) Tj
+ET
+BT
+/F2 9.50 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 146.00 654.00 Tm
+(ACTION) Tj
+ET
+0.940 0.970 0.968 rg
+54.00 615.00 487.00 29.00 re f
+BT
+/F2 9.50 Tf
+0.000 0.560 0.520 rg
+1 0 0 1 66.00 625.00 Tm
+(A) Tj
+ET
+BT
+/F1 9.50 Tf
+0.105 0.145 0.175 rg
+1 0 0 1 146.00 625.00 Tm
+(Enable automatic adaptive signal control) Tj
+ET
+1.000 1.000 1.000 rg
+54.00 586.00 487.00 29.00 re f
+BT
+/F2 9.50 Tf
+0.000 0.560 0.520 rg
+1 0 0 1 66.00 596.00 Tm
+(M) Tj
+ET
+BT
+/F1 9.50 Tf
+0.105 0.145 0.175 rg
+1 0 0 1 146.00 596.00 Tm
+(Enable manual signal-control mode) Tj
+ET
+0.940 0.970 0.968 rg
+54.00 557.00 487.00 29.00 re f
+BT
+/F2 9.50 Tf
+0.000 0.560 0.520 rg
+1 0 0 1 66.00 567.00 Tm
+(1 / 2 / 3 / 4) Tj
+ET
+BT
+/F1 9.50 Tf
+0.105 0.145 0.175 rg
+1 0 0 1 146.00 567.00 Tm
+(Set EAST / WEST / NORTH / SOUTH green in manual mode) Tj
+ET
+1.000 1.000 1.000 rg
+54.00 528.00 487.00 29.00 re f
+BT
+/F2 9.50 Tf
+0.000 0.560 0.520 rg
+1 0 0 1 66.00 538.00 Tm
+(C) Tj
+ET
+BT
+/F1 9.50 Tf
+0.105 0.145 0.175 rg
+1 0 0 1 146.00 538.00 Tm
+(Cycle through the three camera views) Tj
+ET
+0.940 0.970 0.968 rg
+54.00 499.00 487.00 29.00 re f
+BT
+/F2 9.50 Tf
+0.000 0.560 0.520 rg
+1 0 0 1 66.00 509.00 Tm
+(W) Tj
+ET
+BT
+/F1 9.50 Tf
+0.105 0.145 0.175 rg
+1 0 0 1 146.00 509.00 Tm
+(Cycle CLEAR, RAIN, and FOG weather) Tj
+ET
+1.000 1.000 1.000 rg
+54.00 470.00 487.00 29.00 re f
+BT
+/F2 9.50 Tf
+0.000 0.560 0.520 rg
+1 0 0 1 66.00 480.00 Tm
+(E) Tj
+ET
+BT
+/F1 9.50 Tf
+0.105 0.145 0.175 rg
+1 0 0 1 146.00 480.00 Tm
+(Spawn an ambulance in its dedicated lane) Tj
+ET
+0.940 0.970 0.968 rg
+54.00 441.00 487.00 29.00 re f
+BT
+/F2 9.50 Tf
+0.000 0.560 0.520 rg
+1 0 0 1 66.00 451.00 Tm
+(R) Tj
+ET
+BT
+/F1 9.50 Tf
+0.105 0.145 0.175 rg
+1 0 0 1 146.00 451.00 Tm
+(Reset the full simulation) Tj
+ET
+1.000 1.000 1.000 rg
+54.00 412.00 487.00 29.00 re f
+BT
+/F2 9.50 Tf
+0.000 0.560 0.520 rg
+1 0 0 1 66.00 422.00 Tm
+(ESC) Tj
+ET
+BT
+/F1 9.50 Tf
+0.105 0.145 0.175 rg
+1 0 0 1 146.00 422.00 Tm
+(Exit the application) Tj
+ET
+BT
+/F2 13.50 Tf
+0.000 0.560 0.520 rg
+1 0 0 1 54.00 398.00 Tm
+(Automatic Decision Workflow) Tj
+ET
+0.960 0.650 0.160 rg
+54.00 370.00 7.00 7.00 re f
+BT
+/F2 10.50 Tf
+0.105 0.145 0.175 rg
+1 0 0 1 71.00 374.00 Tm
+(1. Observe) Tj
+ET
+BT
+/F1 9.60 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 71.00 357.00 Tm
+(Count approaching vehicles and accumulate each vehicle's waiting time.) Tj
+ET
+0.960 0.650 0.160 rg
+54.00 331.50 7.00 7.00 re f
+BT
+/F2 10.50 Tf
+0.105 0.145 0.175 rg
+1 0 0 1 71.00 335.50 Tm
+(2. Prioritize) Tj
+ET
+BT
+/F1 9.60 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 71.00 318.50 Tm
+(Check first for an ambulance; emergency demand overrides normal selection.) Tj
+ET
+0.960 0.650 0.160 rg
+54.00 293.00 7.00 7.00 re f
+BT
+/F2 10.50 Tf
+0.105 0.145 0.175 rg
+1 0 0 1 71.00 297.00 Tm
+(3. Score) Tj
+ET
+BT
+/F1 9.60 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 71.00 280.00 Tm
+(Combine density, total waiting time, long waits, and directional fairness.) Tj
+ET
+0.960 0.650 0.160 rg
+54.00 254.50 7.00 7.00 re f
+BT
+/F2 10.50 Tf
+0.105 0.145 0.175 rg
+1 0 0 1 71.00 258.50 Tm
+(4. Decide) Tj
+ET
+BT
+/F1 9.60 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 71.00 241.50 Tm
+(Choose the highest-scoring direction and calculate its green duration.) Tj
+ET
+0.960 0.650 0.160 rg
+54.00 216.00 7.00 7.00 re f
+BT
+/F2 10.50 Tf
+0.105 0.145 0.175 rg
+1 0 0 1 71.00 220.00 Tm
+(5. Act) Tj
+ET
+BT
+/F1 9.60 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 71.00 203.00 Tm
+(Update all signal states and allow the selected traffic stream to move.) Tj
+ET
+0.960 0.650 0.160 rg
+54.00 177.50 7.00 7.00 re f
+BT
+/F2 10.50 Tf
+0.105 0.145 0.175 rg
+1 0 0 1 71.00 181.50 Tm
+(6. Evaluate) Tj
+ET
+BT
+/F1 9.60 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 71.00 164.50 Tm
+(Update congestion history, prediction, efficiency score, and difficulty.) Tj
+ET
+0.820 0.860 0.870 RG
+0.70 w
+54.00 43.00 m 541.00 43.00 l S
+BT
+/F1 8.00 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 54.00 25.00 Tm
+(AI Smart Traffic Control System) Tj
+ET
+BT
+/F1 8.00 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 496.00 25.00 Tm
+(Page 5 / 7) Tj
+ET
+endstream
+endobj
+15 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 16 0 R >>
+endobj
+16 0 obj
+<< /Length 6163 >>
+stream
+0.055 0.125 0.180 rg
+0.00 730.00 595.00 112.00 re f
+0.000 0.560 0.520 rg
+0.00 730.00 12.00 112.00 re f
+BT
+/F2 20.00 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 54.00 788.00 Tm
+(5. Future Project Ideas) Tj
+ET
+BT
+/F1 9.50 Tf
+0.720 0.840 0.870 rg
+1 0 0 1 54.00 764.00 Tm
+(Extensions that can evolve the prototype into a richer smart-city platform) Tj
+ET
+0.940 0.970 0.968 rg
+54.00 649.00 487.00 60.00 re f
+0.000 0.560 0.520 rg
+54.00 649.00 4.00 60.00 re f
+BT
+/F2 10.00 Tf
+0.090 0.680 0.440 rg
+1 0 0 1 70.00 688.00 Tm
+(01) Tj
+ET
+BT
+/F2 11.00 Tf
+0.105 0.145 0.175 rg
+1 0 0 1 106.00 688.00 Tm
+(Computer-vision traffic input) Tj
+ET
+BT
+/F1 9.40 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 106.00 669.00 Tm
+(Replace simulated density counts with vehicle detections from CCTV or) Tj
+ET
+BT
+/F1 9.40 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 106.00 655.50 Tm
+(recorded video using an object-detection model and lane-based tracking.) Tj
+ET
+0.940 0.970 0.968 rg
+54.00 591.00 487.00 60.00 re f
+0.000 0.560 0.520 rg
+54.00 591.00 4.00 60.00 re f
+BT
+/F2 10.00 Tf
+0.090 0.680 0.440 rg
+1 0 0 1 70.00 630.00 Tm
+(02) Tj
+ET
+BT
+/F2 11.00 Tf
+0.105 0.145 0.175 rg
+1 0 0 1 106.00 630.00 Tm
+(Reinforcement-learning controller) Tj
+ET
+BT
+/F1 9.40 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 106.00 611.00 Tm
+(Train an agent to minimize average waiting time, queue length, stops, and) Tj
+ET
+BT
+/F1 9.40 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 106.00 597.50 Tm
+(emergency delay, then compare it with the current explainable heuristic.) Tj
+ET
+0.940 0.970 0.968 rg
+54.00 533.00 487.00 60.00 re f
+0.000 0.560 0.520 rg
+54.00 533.00 4.00 60.00 re f
+BT
+/F2 10.00 Tf
+0.090 0.680 0.440 rg
+1 0 0 1 70.00 572.00 Tm
+(03) Tj
+ET
+BT
+/F2 11.00 Tf
+0.105 0.145 0.175 rg
+1 0 0 1 106.00 572.00 Tm
+(Connected multi-intersection network) Tj
+ET
+BT
+/F1 9.40 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 106.00 553.00 Tm
+(Add several junctions that exchange queue information and coordinate green) Tj
+ET
+BT
+/F1 9.40 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 106.00 539.50 Tm
+(waves along busy routes instead of optimizing only one intersection.) Tj
+ET
+0.940 0.970 0.968 rg
+54.00 475.00 487.00 60.00 re f
+0.000 0.560 0.520 rg
+54.00 475.00 4.00 60.00 re f
+BT
+/F2 10.00 Tf
+0.090 0.680 0.440 rg
+1 0 0 1 70.00 514.00 Tm
+(04) Tj
+ET
+BT
+/F2 11.00 Tf
+0.105 0.145 0.175 rg
+1 0 0 1 106.00 514.00 Tm
+(Pedestrians, bicycles, and public transport) Tj
+ET
+BT
+/F1 9.40 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 106.00 495.00 Tm
+(Model crossings, pedestrian-request buttons, bicycle lanes, and priority for) Tj
+ET
+BT
+/F1 9.40 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 106.00 481.50 Tm
+(buses to improve realism and accessibility.) Tj
+ET
+0.940 0.970 0.968 rg
+54.00 417.00 487.00 60.00 re f
+0.000 0.560 0.520 rg
+54.00 417.00 4.00 60.00 re f
+BT
+/F2 10.00 Tf
+0.090 0.680 0.440 rg
+1 0 0 1 70.00 456.00 Tm
+(05) Tj
+ET
+BT
+/F2 11.00 Tf
+0.105 0.145 0.175 rg
+1 0 0 1 106.00 456.00 Tm
+(Incident detection and rerouting) Tj
+ET
+BT
+/F1 9.40 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 106.00 437.00 Tm
+(Simulate accidents, blocked lanes, construction, and stalled vehicles, then) Tj
+ET
+BT
+/F1 9.40 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 106.00 423.50 Tm
+(recommend alternate paths and adjust nearby signals.) Tj
+ET
+0.940 0.970 0.968 rg
+54.00 359.00 487.00 60.00 re f
+0.000 0.560 0.520 rg
+54.00 359.00 4.00 60.00 re f
+BT
+/F2 10.00 Tf
+0.090 0.680 0.440 rg
+1 0 0 1 70.00 398.00 Tm
+(06) Tj
+ET
+BT
+/F2 11.00 Tf
+0.105 0.145 0.175 rg
+1 0 0 1 106.00 398.00 Tm
+(Smart-city analytics dashboard) Tj
+ET
+BT
+/F1 9.40 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 106.00 379.00 Tm
+(Store time-series metrics and present charts for throughput, average delay,) Tj
+ET
+BT
+/F1 9.40 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 106.00 365.50 Tm
+(queue length, emergency travel time, violations, and weather impact.) Tj
+ET
+0.940 0.970 0.968 rg
+54.00 301.00 487.00 60.00 re f
+0.000 0.560 0.520 rg
+54.00 301.00 4.00 60.00 re f
+BT
+/F2 10.00 Tf
+0.090 0.680 0.440 rg
+1 0 0 1 70.00 340.00 Tm
+(07) Tj
+ET
+BT
+/F2 11.00 Tf
+0.105 0.145 0.175 rg
+1 0 0 1 106.00 340.00 Tm
+(Environmental optimization) Tj
+ET
+BT
+/F1 9.40 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 106.00 321.00 Tm
+(Estimate idle time, fuel consumption, and emissions so signal decisions can) Tj
+ET
+BT
+/F1 9.40 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 106.00 307.50 Tm
+(optimize both mobility and sustainability.) Tj
+ET
+0.940 0.970 0.968 rg
+54.00 243.00 487.00 60.00 re f
+0.000 0.560 0.520 rg
+54.00 243.00 4.00 60.00 re f
+BT
+/F2 10.00 Tf
+0.090 0.680 0.440 rg
+1 0 0 1 70.00 282.00 Tm
+(08) Tj
+ET
+BT
+/F2 11.00 Tf
+0.105 0.145 0.175 rg
+1 0 0 1 106.00 282.00 Tm
+(IoT and hardware prototype) Tj
+ET
+BT
+/F1 9.40 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 106.00 263.00 Tm
+(Connect sensors, a Raspberry Pi or microcontroller, and LED traffic lights) Tj
+ET
+BT
+/F1 9.40 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 106.00 249.50 Tm
+(to demonstrate how the software could control a physical model intersection.) Tj
+ET
+0.940 0.970 0.968 rg
+54.00 185.00 487.00 60.00 re f
+0.000 0.560 0.520 rg
+54.00 185.00 4.00 60.00 re f
+BT
+/F2 10.00 Tf
+0.090 0.680 0.440 rg
+1 0 0 1 70.00 224.00 Tm
+(09) Tj
+ET
+BT
+/F2 11.00 Tf
+0.105 0.145 0.175 rg
+1 0 0 1 106.00 224.00 Tm
+(Map and digital-twin integration) Tj
+ET
+BT
+/F1 9.40 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 106.00 205.00 Tm
+(Import real road geometry and traffic data to recreate a campus,) Tj
+ET
+BT
+/F1 9.40 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 106.00 191.50 Tm
+(neighborhood, or city junction as an interactive digital twin.) Tj
+ET
+0.940 0.970 0.968 rg
+54.00 113.50 487.00 73.50 re f
+0.000 0.560 0.520 rg
+54.00 113.50 4.00 73.50 re f
+BT
+/F2 10.00 Tf
+0.090 0.680 0.440 rg
+1 0 0 1 70.00 166.00 Tm
+(10) Tj
+ET
+BT
+/F2 11.00 Tf
+0.105 0.145 0.175 rg
+1 0 0 1 106.00 166.00 Tm
+(Scenario and reporting tools) Tj
+ET
+BT
+/F1 9.40 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 106.00 147.00 Tm
+(Allow users to save test scenarios, replay events, compare control) Tj
+ET
+BT
+/F1 9.40 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 106.00 133.50 Tm
+(strategies, and export evaluation reports for research or classroom) Tj
+ET
+BT
+/F1 9.40 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 106.00 120.00 Tm
+(assessment.) Tj
+ET
+0.820 0.860 0.870 RG
+0.70 w
+54.00 43.00 m 541.00 43.00 l S
+BT
+/F1 8.00 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 54.00 25.00 Tm
+(AI Smart Traffic Control System) Tj
+ET
+BT
+/F1 8.00 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 496.00 25.00 Tm
+(Page 6 / 7) Tj
+ET
+endstream
+endobj
+17 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 18 0 R >>
+endobj
+18 0 obj
+<< /Length 4438 >>
+stream
+0.055 0.125 0.180 rg
+0.00 730.00 595.00 112.00 re f
+0.000 0.560 0.520 rg
+0.00 730.00 12.00 112.00 re f
+BT
+/F2 20.00 Tf
+1.000 1.000 1.000 rg
+1 0 0 1 54.00 788.00 Tm
+(6. Value, Technology, and Development Roadmap) Tj
+ET
+BT
+/F1 9.50 Tf
+0.720 0.840 0.870 rg
+1 0 0 1 54.00 764.00 Tm
+(Why the project matters and how it can be developed in practical stages) Tj
+ET
+BT
+/F2 13.50 Tf
+0.000 0.560 0.520 rg
+1 0 0 1 54.00 697.00 Tm
+(Expected Value) Tj
+ET
+0.090 0.680 0.440 rg
+54.00 669.00 7.00 7.00 re f
+BT
+/F2 10.50 Tf
+0.105 0.145 0.175 rg
+1 0 0 1 71.00 673.00 Tm
+(Educational value) Tj
+ET
+BT
+/F1 9.60 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 71.00 656.00 Tm
+(Explains adaptive control, simulation, real-time graphics, data history,) Tj
+ET
+BT
+/F1 9.60 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 71.00 642.50 Tm
+(prediction, and emergency priority in one visible system.) Tj
+ET
+0.090 0.680 0.440 rg
+54.00 617.00 7.00 7.00 re f
+BT
+/F2 10.50 Tf
+0.105 0.145 0.175 rg
+1 0 0 1 71.00 621.00 Tm
+(Operational insight) Tj
+ET
+BT
+/F1 9.60 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 71.00 604.00 Tm
+(Lets users observe how signal timing, queue formation, weather, and traffic) Tj
+ET
+BT
+/F1 9.60 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 71.00 590.50 Tm
+(violations affect intersection performance.) Tj
+ET
+0.090 0.680 0.440 rg
+54.00 565.00 7.00 7.00 re f
+BT
+/F2 10.50 Tf
+0.105 0.145 0.175 rg
+1 0 0 1 71.00 569.00 Tm
+(Research foundation) Tj
+ET
+BT
+/F1 9.60 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 71.00 552.00 Tm
+(Provides a controlled baseline against which new optimization algorithms or) Tj
+ET
+BT
+/F1 9.60 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 71.00 538.50 Tm
+(machine-learning policies can be compared.) Tj
+ET
+0.090 0.680 0.440 rg
+54.00 513.00 7.00 7.00 re f
+BT
+/F2 10.50 Tf
+0.105 0.145 0.175 rg
+1 0 0 1 71.00 517.00 Tm
+(Public demonstration) Tj
+ET
+BT
+/F1 9.60 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 71.00 500.00 Tm
+(Offers a visually engaging way to communicate smart-city ideas to instructors,) Tj
+ET
+BT
+/F1 9.60 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 71.00 486.50 Tm
+(students, decision-makers, and non-technical audiences.) Tj
+ET
+BT
+/F2 13.50 Tf
+0.000 0.560 0.520 rg
+1 0 0 1 54.00 465.00 Tm
+(Current Technology Stack) Tj
+ET
+BT
+/F1 10.20 Tf
+0.105 0.145 0.175 rg
+1 0 0 1 54.00 441.00 Tm
+(Python provides simulation logic and state management. PyOpenGL supplies OpenGL, GLUT, and GLU) Tj
+ET
+BT
+/F1 10.20 Tf
+0.105 0.145 0.175 rg
+1 0 0 1 54.00 426.50 Tm
+(functions for real-time 3D rendering, camera projection, geometric models, text, depth testing,) Tj
+ET
+BT
+/F1 10.20 Tf
+0.105 0.145 0.175 rg
+1 0 0 1 54.00 412.00 Tm
+(rain, and fog. The design uses only local runtime data and has no network or database) Tj
+ET
+BT
+/F1 10.20 Tf
+0.105 0.145 0.175 rg
+1 0 0 1 54.00 397.50 Tm
+(dependency.) Tj
+ET
+BT
+/F2 13.50 Tf
+0.000 0.560 0.520 rg
+1 0 0 1 54.00 375.00 Tm
+(Suggested Development Roadmap) Tj
+ET
+0.000 0.560 0.520 rg
+54.00 347.00 7.00 7.00 re f
+BT
+/F2 10.50 Tf
+0.105 0.145 0.175 rg
+1 0 0 1 71.00 351.00 Tm
+(Phase 1 - Validation) Tj
+ET
+BT
+/F1 9.60 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 71.00 334.00 Tm
+(Measure average wait, throughput, queue length, and emergency delay; add) Tj
+ET
+BT
+/F1 9.60 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 71.00 320.50 Tm
+(repeatable traffic scenarios.) Tj
+ET
+0.000 0.560 0.520 rg
+54.00 295.00 7.00 7.00 re f
+BT
+/F2 10.50 Tf
+0.105 0.145 0.175 rg
+1 0 0 1 71.00 299.00 Tm
+(Phase 2 - Visualization) Tj
+ET
+BT
+/F1 9.60 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 71.00 282.00 Tm
+(Add charts, configuration controls, scenario saving, and result export.) Tj
+ET
+0.000 0.560 0.520 rg
+54.00 256.50 7.00 7.00 re f
+BT
+/F2 10.50 Tf
+0.105 0.145 0.175 rg
+1 0 0 1 71.00 260.50 Tm
+(Phase 3 - Intelligence) Tj
+ET
+BT
+/F1 9.60 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 71.00 243.50 Tm
+(Introduce computer vision or reinforcement learning and compare it with the) Tj
+ET
+BT
+/F1 9.60 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 71.00 230.00 Tm
+(existing controller.) Tj
+ET
+0.000 0.560 0.520 rg
+54.00 204.50 7.00 7.00 re f
+BT
+/F2 10.50 Tf
+0.105 0.145 0.175 rg
+1 0 0 1 71.00 208.50 Tm
+(Phase 4 - Scale) Tj
+ET
+BT
+/F1 9.60 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 71.00 191.50 Tm
+(Connect multiple intersections, real map data, IoT hardware, or a web-based) Tj
+ET
+BT
+/F1 9.60 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 71.00 178.00 Tm
+(monitoring dashboard.) Tj
+ET
+0.820 0.860 0.870 RG
+0.70 w
+54.00 43.00 m 541.00 43.00 l S
+BT
+/F1 8.00 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 54.00 25.00 Tm
+(AI Smart Traffic Control System) Tj
+ET
+BT
+/F1 8.00 Tf
+0.390 0.450 0.490 rg
+1 0 0 1 496.00 25.00 Tm
+(Page 7 / 7) Tj
+ET
+endstream
+endobj
+xref
+0 19
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000161 00000 n 
+0000000258 00000 n 
+0000000360 00000 n 
+0000000496 00000 n 
+0000002698 00000 n 
+0000002834 00000 n 
+0000007222 00000 n 
+0000007359 00000 n 
+0000012516 00000 n 
+0000012654 00000 n 
+0000017873 00000 n 
+0000018011 00000 n 
+0000022479 00000 n 
+0000022617 00000 n 
+0000028833 00000 n 
+0000028971 00000 n 
+trailer
+<< /Size 19 /Root 1 0 R /Info << /Title (AI Smart Traffic Control System - Project Ideas and Features) /Author (Project Documentation) /Subject (Project concept and feature summary) >> >>
+startxref
+33462
+%%EOF
